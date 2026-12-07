@@ -22,8 +22,8 @@ const slides = [
     exemplo: 'Analista, jornalista, editor e alguém para atacar a sua tese.' },
   { nome: '06-autoeficacia', rotulo: 'O olhar da psicologia', titulo: 'Autoeficácia',
     sub: 'Metas específicas e difíceis rendem mais do que “faça o seu melhor”.', fonte: 'Locke e Latham, 35 anos de pesquisa sobre metas' },
-  { nome: '07-cta', rotulo: 'Para começar amanhã', titulo: 'Comenta <i>AMBIÇÃO</i>',
-    sub: 'e eu te mando o prompt de profundidade do Felix, traduzido.' },
+  { nome: '07-cta', rotulo: 'Se fez sentido', titulo: '<i>Compartilhe</i>',
+    sub: 'com quem também já está entendendo a verdadeira transformação da IA.' },
 ];
 
 const avatarUri = 'file://' + path.join(DIR, 'avatar_bordo.webp');
