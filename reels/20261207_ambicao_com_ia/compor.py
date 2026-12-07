@@ -28,7 +28,7 @@ a, m, b = n, n + 1, n + 2
 f.append("".join(f"[{i}:v]fps=30,format=rgba[q{i}];" for i in range(n)) +
          "".join(f"[q{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[fundo]")
 # avatar 1:1 → cobre 700x680 com foco no rosto
-f.append(f"[{a}:v]fps=30,scale={W}:-1,crop={W}:{H}:0:(ih-{H})*0.25,format=rgba[av0]")
+f.append(f"[{a}:v]fps=30,crop=900:880:90:40,scale={W}:{H},format=rgba[av0]")
 f.append(f"[av0][{m}:v]alphamerge[av]")
 f.append(f"[fundo][{b}:v]overlay=186:1196[f1]")
 f.append(f"[f1][av]overlay=190:1200:shortest=1,format=yuv420p[v]")
