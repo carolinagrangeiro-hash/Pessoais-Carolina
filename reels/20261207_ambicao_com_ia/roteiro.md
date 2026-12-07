@@ -19,4 +19,5 @@ O Felix Rieseberg, que lidera engenharia do Claude na Anthropic, divide ambiçã
 Como psicóloga, destaco a autoeficácia: metas específicas e difíceis rendem mais, para a equipe e para a IA.
 Compartilhe com quem também já está entendendo a verdadeira transformação da IA.
 Fonte: Felix Rieseberg, "How to be more ambitious" (felixrieseberg.com).
+Vídeo feito com IA.
 #NovaEconomiaCG
